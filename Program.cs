@@ -39,3 +39,59 @@ int.TryParse(Console.ReadLine(), out int birthyear);
 //string operation
 Console.WriteLine($"hi {name}, you are roughly{2026-birthyear}years old ");
 
+
+
+
+
+using System;
+
+// Base class
+class Character
+{
+    public virtual void Attack()
+    {
+        Console.WriteLine("Character attacks.");
+    }
+}
+
+// Derived class
+class Warrior : Character
+{
+    public override void Attack()
+    {
+        Console.WriteLine("Warrior attacks with a sword.");
+    }
+}
+
+// Interface
+interface IFlyable
+{
+    void Fly();
+}
+
+// Derived class implementing an interface
+class Mage : Character, IFlyable
+{
+    public override void Attack()
+    {
+        Console.WriteLine("Mage attacks with a fire spell.");
+    }
+
+    public void Fly()
+    {
+        Console.WriteLine("Mage is flying.");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Warrior warrior = new Warrior();
+        Mage mage = new Mage();
+
+        warrior.Attack();
+        mage.Attack();
+        mage.Fly();
+    }
+}
