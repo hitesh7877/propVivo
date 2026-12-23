@@ -1,25 +1,27 @@
 {
   "format": 1,
   "restore": {
-    "C:\\console\\propvivo\\propvivo.csproj": {}
+    "E:\\hh\\propVivo\\propvivo.csproj": {}
   },
   "projects": {
-    "C:\\console\\propvivo\\propvivo.csproj": {
+    "E:\\hh\\propVivo\\propvivo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\console\\propvivo\\propvivo.csproj",
+        "projectUniqueName": "E:\\hh\\propVivo\\propvivo.csproj",
         "projectName": "propvivo",
-        "projectPath": "C:\\console\\propvivo\\propvivo.csproj",
-        "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
-        "outputPath": "C:\\console\\propvivo\\obj\\",
+        "projectPath": "E:\\hh\\propVivo\\propvivo.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "E:\\hh\\propVivo\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\student\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
